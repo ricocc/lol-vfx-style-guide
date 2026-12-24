@@ -187,7 +187,22 @@ figure p, figure ul, .image-note { font-size: .91em; color: var(--muted); }
   .pdf-downloads ul { grid-template-columns: 1fr; }
 }
 @media print {
-  .pdf-downloads { display: none; }
+  .pdf-downloads, .agent-guide { display: none; }
+}
+
+.agent-guide > p { max-width: 55ch; }
+.agent-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
+#agent-copy {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
+  padding: 6px 14px; border: 1px solid #a88b59; border-radius: 5px;
+  color: #f5dfb6; background: #192a33; font: inherit; font-size: .9em;
+}
+#agent-copy:hover { background: #243c49; }
+#agent-copy-status { color: var(--teal); font-size: .88em; }
+#agent-context {
+  width: 100%; min-height: 15em; margin-top: 14px; padding: 10px;
+  border: 1px solid var(--line); border-radius: 4px;
+  color: var(--ink); background: var(--subtle-surface); font: inherit;
 }
 
 /* The reading pages keep the guide's palette in either interface theme. */
@@ -212,7 +227,7 @@ figure p, figure ul, .image-note { font-size: .91em; color: var(--muted); }
     padding: var(--page-gutter);
     border-radius: 7px;
   }
-  .topic, .contents, .pdf-downloads, .colophon {
+  .topic, .contents, .pdf-downloads, .agent-guide, .colophon {
     background: radial-gradient(ellipse at 100% 0, #102734 0, transparent 58%), var(--paper);
   }
   .topic-head .meta {
@@ -226,7 +241,7 @@ figure p, figure ul, .image-note { font-size: .91em; color: var(--muted); }
     flex: 0 1 150px;
     background: linear-gradient(90deg, #a17e46, transparent);
   }
-  .topic-head h3, .contents h2, .pdf-downloads h2 { color: var(--accent); }
+  .topic-head h3, .contents h2, .pdf-downloads h2, .agent-guide h2 { color: var(--accent); }
   .contents li strong { color: #edd9ac; }
   .cover, .divider { border: 1px solid var(--paper-border); }
   .divider {

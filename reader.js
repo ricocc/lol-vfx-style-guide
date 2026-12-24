@@ -104,3 +104,28 @@ document.querySelector('main').addEventListener('click', (event) => {
 lightbox.addEventListener('click', (event) => {
   if (event.target === lightbox) lightbox.close();
 });
+
+async function copyAgentContext(event) {
+  const button = event.currentTarget;
+  const field = document.querySelector('#agent-context');
+  const status = document.querySelector('#agent-copy-status');
+
+  try {
+    await navigator.clipboard.writeText(field.value);
+    field.hidden = true;
+    status.textContent = button.dataset.success;
+  } catch {
+    field.hidden = false;
+    field.focus();
+    field.select();
+    if (document.execCommand('copy')) {
+      button.focus();
+      field.hidden = true;
+      status.textContent = button.dataset.success;
+    } else {
+      status.textContent = button.dataset.failure;
+    }
+  }
+}
+
+document.querySelector('#agent-copy')?.addEventListener('click', copyAgentContext);
