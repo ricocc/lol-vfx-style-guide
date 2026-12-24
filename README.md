@@ -1,2 +1,40 @@
-# lol-vfx-style-guide
-《英雄联盟 VFX 风格指南》的非官方阅读网站，多语言版本以及 PDF 
+# League of Legends VFX Style Guide Reader
+
+《英雄联盟》视觉特效制作指南的非官方多语言阅读版。网站按英文原稿的页序排版，收录玩法表达、明度、色彩、形状和时间节奏等制作准则。
+
+An unofficial multilingual reader for Riot Games’ League of Legends VFX Style Guide. It preserves the original page sequence and includes chapter navigation, zoomable figures, seven original demo clips, and light and dark themes.
+
+## 阅读 / Read
+
+直接在浏览器打开 `index.html` 即可离线阅读。语言切换保留当前小节和主题。
+
+Open `index.html` in a browser to read offline. Switching languages keeps your current section and theme.
+
+| 语言 / Language | 入口 / Entry |
+| --- | --- |
+| 简体中文 | [index.html](index.html) |
+| English · Original | [en.html](en.html) |
+| 日本語 | [ja.html](ja.html) |
+| 한국어 | [ko.html](ko.html) |
+| Español | [es.html](es.html) |
+
+## 发布到 GitHub Pages
+
+- **仓库名**　`lol-vfx-style-guide`
+- **仓库地址**　[ricocc/lol-vfx-style-guide](https://github.com/ricocc/lol-vfx-style-guide)
+- **仓库描述**　Unofficial multilingual reader for the League of Legends VFX Style Guide, with illustrations, demo clips, and light and dark themes.
+
+1. 将本文件夹里的内容复制到仓库根目录，包括 `assets/`、`licenses/` 和隐藏文件 `.nojekyll`。入口文件 `index.html` 应和 `README.md` 同级。
+2. 在仓库的 **Settings → Pages** 中，选择 **Deploy from a branch**，指定 `main` 和 `/ (root)`，然后保存。发布后从 Pages 设置里的 **Visit site** 打开站点。[GitHub Pages 发布文档](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+五种语言页面的 GitHub 图标共用 [`site-config.js`](site-config.js) 中配置的仓库地址。
+
+这是纯静态网站，HTML、样式、脚本、插图和视频都在仓库内。
+
+## 署名 / Credits
+
+原指南 *The Complete Guide to Creating Visual Effects Within League of Legends* 由 Riot Games《英雄联盟》视觉特效团队编制。本阅读版中的原稿文字、插图和演示来自该指南。
+
+The original guide, illustrations, and demo clips are credited to Riot Games and the League of Legends VFX discipline.
+
+图标来自 [Lucide](https://lucide.dev/)。许可文本见 [`licenses/`](licenses/)。
