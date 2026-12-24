@@ -34,9 +34,9 @@ Open `index.html` in a browser to read offline. Switching languages keeps your c
 1. 将本文件夹里的内容复制到仓库根目录，包括 `assets/`、`PDF/`、`licenses/` 和隐藏文件 `.nojekyll`。入口文件 `index.html` 应和 `README.md` 同级。
 2. 在仓库的 **Settings → Pages** 中，选择 **Deploy from a branch**，指定 `main` 和 `/ (root)`，然后保存。发布后从 Pages 设置里的 **Visit site** 打开站点。[GitHub Pages 发布文档](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-五种语言页面的 GitHub 图标共用 [`site-config.js`](site-config.js) 中配置的仓库地址。
+五种语言页面的 GitHub 图标共用 [`site-config.js`](assets/js/site-config.js) 中配置的仓库地址。
 
-这是纯静态网站，HTML、样式、脚本、插图和视频都在仓库内。
+根目录存放五种语言的 HTML 入口。样式位于 `assets/css/`，脚本位于 `assets/js/`，插图、视频和分享图位于 `assets/`，PDF 位于 `PDF/`。
 
 ## 署名 / Credits
 

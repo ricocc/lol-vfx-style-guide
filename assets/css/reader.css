@@ -87,7 +87,7 @@ p { margin: 0 0 .65em; }
 .contents li a > span, .contents b { color: var(--accent); font: 16px Georgia, serif; }
 .contents li small { color: var(--muted); display: block; }
 .contents .image-note { margin: 15px 0 0; }
-.divider { color: #f4f4ed; background: #0c2232 url("assets/chapter.jpg") center / cover; display: grid; align-content: center; min-height: 230px; border: 0; }
+.divider { color: #f4f4ed; background: #0c2232 url("../chapter.jpg") center / cover; display: grid; align-content: center; min-height: 230px; border: 0; }
 .divider h2 { margin: 0 0 .3em; }
 .divider p { color: #cfdee2; }
 .divider .folio { border-color: #4b5965; color: #c0cdd2; }
